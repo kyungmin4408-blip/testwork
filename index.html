@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Study Archive</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background: #111c32;
+    color: white;
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #65a5ff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #65a5ff;
+}
+
+/* MAIN */
+.main {
+    background: linear-gradient(120deg, #142440, #2865a8);
+    color: white;
+    padding: 100px 10%;
+    min-height: 350px;
+}
+
+.main h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.main p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #dce8f7;
+}
+
+.main button {
+    margin-top: 30px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 7px;
+    background: #65a5ff;
+    color: white;
+    cursor: pointer;
+}
+
+/* CONTENT */
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+.title {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+/* CATEGORY */
+.category {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0000000d;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+}
+
+.card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.icon {
+    font-size: 35px;
+}
+
+/* RECORD */
+.record {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.record-item {
+    padding: 20px 5px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.record-item:last-child {
+    border: none;
+}
+
+.record-item p {
+    color: #888;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* PROJECT */
+.project {
+    background: #e5efff;
+    padding: 35px;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    background: #111c32;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    line-height: 2;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+    header {
+        padding: 0 5%;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .main h1 {
+        font-size: 30px;
+    }
+
+    .category {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 상단 메뉴 -->
+<header>
+    <div class="logo">MY STUDY.</div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#study">STUDY</a>
+        <a href="#record">RECORD</a>
+        <a href="#project">PROJECT</a>
+    </nav>
+</header>
+
+<!-- 메인 화면 -->
+<section class="main" id="home">
+
+    <h1>MY STUDY ARCHIVE</h1>
+
+    <p>
+        나만의 지식과 경험을 기록하는 공간입니다.<br>
+        공부한 내용을 정리하고 새로운 기술을 배워보세요.<br>
+        작은 배움이 모여 더 큰 성장이 됩니다.
+    </p>
+
+    <button onclick="location.href='#study'">
+        공부 시작하기 →
+    </button>
+
+</section>
+
+<!-- 공부 카테고리 -->
+<section class="container" id="study">
+
+    <h2 class="title">📚 STUDY CATEGORY</h2>
+
+    <div class="category">
+
+        <div class="card">
+            <div class="icon">🐍</div>
+            <h3>Python</h3>
+            <p>파이썬 기초 문법과 함수, 클래스 및 라이브러리 학습</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">☕</div>
+            <h3>Java</h3>
+            <p>객체지향 프로그래밍과 배열, 자료형 학습</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>HTML / CSS</h3>
+            <p>웹페이지 제작 및 웹 디자인 기술 정리</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📡</div>
+            <h3>Network</h3>
+            <p>네트워크 통신과 프로토콜 및 데이터 전송 학습</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>AI / API</h3>
+            <p>인공지능과 LLM 및 API 활용 방법 정리</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Programming</h3>
+            <p>다양한 프로그래밍 언어와 코딩 문제 해결</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 최근 공부 기록 -->
+<section class="container" id="record">
+
+    <h2 class="title">📝 RECENT RECORD</h2>
+
+    <div class="record">
+
+        <div class="record-item">
+            <div>
+                <h3>Python API 활용</h3>
+                <p>LLM API 기본 구조와 사용법</p>
+            </div>
+            <span>2026.11.27</span>
+        </div>
+
+        <div class="record-item">
+            <div>
+                <h3>HTML / CSS 학습</h3>
+                <p>웹페이지 레이아웃과 디자인</p>
+            </div>
+            <span>2026.11.25</span>
+        </div>
+
+        <div class="record-item">
+            <div>
+                <h3>Java 프로그래밍</h3>
+                <p>배열과 객체지향 프로그래밍</p>
+            </div>
+            <span>2026.11.20</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- 프로젝트 -->
+<section class="container" id="project">
+
+    <h2 class="title">🚀 MY PROJECT</h2>
+
+    <div class="project">
+        <h3>개인 공부 기록 웹사이트</h3>
+
+        <p>
+            개인적으로 공부한 프로그래밍 지식과 네트워크 기술을
+            체계적으로 관리하기 위해 제작한 웹사이트입니다.
+            학습 내용과 프로젝트를 지속적으로 업데이트할 예정입니다.
+        </p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>MY STUDY ARCHIVE</h3>
+    <p>Learn · Record · Develop</p>
+    <p>Copyright © 2026 My Study Archive</p>
+</footer>
+
+</body>
+</html>
